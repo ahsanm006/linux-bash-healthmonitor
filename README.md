@@ -37,7 +37,7 @@ It records monitoring results in a timestamped log file and can be scheduled to 
 
 Clone the repository:
 
-    git clone https://github.com/YOUR_GITHUB_USERNAME/linux-bash-health-monitor.git
+    git clone https://github.com/ahsanm006/linux-bash-health-monitor.git
 
 Navigate into the project:
 
