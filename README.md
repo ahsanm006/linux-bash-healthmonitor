@@ -1,5 +1,7 @@
 # Linux Bash Health Monitoring and Automation
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 ## Overview
 
 A Bash-based system monitoring script developed on Linux Mint to automate basic Linux system administration and health checks.
